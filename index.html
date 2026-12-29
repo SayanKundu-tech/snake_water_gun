@@ -1,0 +1,203 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Snake Water Gun Game</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <header class="top-bar">
+        <h2>🐍 Snake Water Gun</h2>
+        <button id="sound-toggle" class="sound-btn">
+            🔊 Sound ON
+        </button>
+    </header>
+
+    <main>
+
+        <!-- HOME SCREEN -->
+        <section id="home-screen" class="screen home-screen">
+            <div class="game-card">
+                <div class="game-logo">🐍 💧 🔫</div>
+
+                <h1>Snake Water Gun</h1>
+                <p class="subtitle">Challenge the Computer!</p>
+
+                <label for="player-name">Enter Your Name</label>
+
+                <input
+                    type="text"
+                    id="player-name"
+                    placeholder="Your name..."
+                    maxlength="20"
+                    autocomplete="off"
+                >
+
+                <button id="start-btn" class="primary-btn">
+                    Start Game 🚀
+                </button>
+
+                <p class="rules">
+                    Best of 5 rounds · First to 3 wins
+                </p>
+            </div>
+        </section>
+
+
+        <!-- GAME SCREEN -->
+        <section id="game-screen" class="screen game-screen" hidden>
+
+            <div class="game-heading">
+                <h1>Let's Play!</h1>
+                <p id="welcome-text">Welcome Player</p>
+            </div>
+
+            <div class="round-box">
+                ROUND <span id="round-number">1</span> / 5
+            </div>
+
+            <!-- SCOREBOARD -->
+            <div class="scoreboard">
+
+                <div class="score-card">
+                    <h3 id="player-label">Player</h3>
+                    <div id="player-score" class="score">0</div>
+                </div>
+
+                <div class="vs">VS</div>
+
+                <div class="score-card">
+                    <h3>Computer</h3>
+                    <div id="computer-score" class="score">0</div>
+                </div>
+
+            </div>
+
+
+            <!-- CHOICE AREA -->
+            <div class="choice-area">
+
+                <h2>Choose Your Weapon</h2>
+
+                <div class="choices">
+
+                    <button class="choice-btn" data-choice="0">
+                        <span>🐍</span>
+                        <strong>Snake</strong>
+                        <small>Press 1</small>
+                    </button>
+
+                    <button class="choice-btn" data-choice="1">
+                        <span>💧</span>
+                        <strong>Water</strong>
+                        <small>Press 2</small>
+                    </button>
+
+                    <button class="choice-btn" data-choice="2">
+                        <span>🔫</span>
+                        <strong>Gun</strong>
+                        <small>Press 3</small>
+                    </button>
+
+                </div>
+
+            </div>
+
+
+            <!-- RESULT AREA -->
+            <div class="result-box">
+
+                <h2 id="result-text">
+                    Make your first move!
+                </h2>
+
+                <div class="battle-display">
+
+                    <div>
+                        <p>You</p>
+                        <span id="player-choice">❔</span>
+                    </div>
+
+                    <div class="battle-vs">VS</div>
+
+                    <div>
+                        <p>Computer</p>
+                        <span id="computer-choice">❔</span>
+                    </div>
+
+                </div>
+
+                <p id="round-message">
+                    Choose Snake, Water or Gun.
+                </p>
+
+            </div>
+
+
+            <!-- MATCH OVER -->
+            <div id="match-over" class="match-over" hidden>
+                <h2 id="final-result"></h2>
+                <p id="final-message"></p>
+
+                <button id="play-again" class="primary-btn">
+                    Play Again 🔄
+                </button>
+
+                <button id="new-player" class="secondary-btn">
+                    New Player
+                </button>
+            </div>
+
+
+            <!-- ROUND HISTORY -->
+            <div class="history-box">
+                <h2>📜 Round History</h2>
+
+                <div id="history-list">
+                    <p class="empty-history">No rounds played yet.</p>
+                </div>
+            </div>
+
+
+            <!-- STATISTICS -->
+            <div class="stats-box">
+                <h2>📊 Match Statistics</h2>
+
+                <div class="stats-grid">
+                    <div>
+                        <strong id="total-played">0</strong>
+                        <small>Rounds</small>
+                    </div>
+
+                    <div>
+                        <strong id="total-wins">0</strong>
+                        <small>Wins</small>
+                    </div>
+
+                    <div>
+                        <strong id="total-losses">0</strong>
+                        <small>Losses</small>
+                    </div>
+
+                    <div>
+                        <strong id="total-draws">0</strong>
+                        <small>Draws</small>
+                    </div>
+                </div>
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <p>Snake Water Gun Game | Made with ❤️ using HTML, CSS & JavaScript</p>
+    </footer>
+
+</body>
+</html>
